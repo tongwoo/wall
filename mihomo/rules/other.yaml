@@ -12,6 +12,7 @@ payload:
   - DOMAIN-SUFFIX,godaddy.com
   - DOMAIN-SUFFIX,wsimg.com
   - DOMAIN-SUFFIX,openhands.dev
+  - DOMAIN-SUFFIX,hubspot.com
   # FACEBOOK
   #  - DOMAIN-SUFFIX,facebook.com
   #  - DOMAIN-SUFFIX,facebook.net
