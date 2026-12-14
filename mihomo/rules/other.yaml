@@ -11,6 +11,7 @@ payload:
   - DOMAIN-SUFFIX,protomaps.com
   - DOMAIN-SUFFIX,godaddy.com
   - DOMAIN-SUFFIX,wsimg.com
+  - DOMAIN-SUFFIX,openhands.dev
   # FACEBOOK
   #  - DOMAIN-SUFFIX,facebook.com
   #  - DOMAIN-SUFFIX,facebook.net
