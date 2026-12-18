@@ -38,4 +38,5 @@ payload:
   # TIKTOK
   - DOMAIN-SUFFIX,business-api.tiktok.com
   - DOMAIN-SUFFIX,ads.tiktok.com
+  - DOMAIN-SUFFIX,tiktokcdn.com
 
