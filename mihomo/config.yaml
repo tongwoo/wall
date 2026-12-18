@@ -51,7 +51,7 @@ rule-providers:
     format: yaml
     url: "https://raw.githubusercontent.com/tongwoo/wall/main/mihomo/rules/local.yaml"
     path: ./providers/local.yaml
-    interval: 3600
+    interval: 600
     proxy: PROXY
 
   develop:
@@ -60,7 +60,7 @@ rule-providers:
     format: yaml
     url: "https://raw.githubusercontent.com/tongwoo/wall/main/mihomo/rules/develop.yaml"
     path: ./providers/develop.yaml
-    interval: 3600
+    interval: 600
     proxy: PROXY
 
   ai:
@@ -69,7 +69,7 @@ rule-providers:
     format: yaml
     url: "https://raw.githubusercontent.com/tongwoo/wall/main/mihomo/rules/ai.yaml"
     path: ./providers/ai.yaml
-    interval: 3600
+    interval: 600
     proxy: PROXY
 
   ai-flow:
@@ -78,7 +78,7 @@ rule-providers:
     format: yaml
     url: "https://raw.githubusercontent.com/tongwoo/wall/main/mihomo/rules/ai-flow.yaml"
     path: ./providers/ai-flow.yaml
-    interval: 3600
+    interval: 600
     proxy: PROXY
 
   other:
@@ -87,7 +87,7 @@ rule-providers:
     format: yaml
     url: "https://raw.githubusercontent.com/tongwoo/wall/main/mihomo/rules/other.yaml"
     path: ./providers/other.yaml
-    interval: 3600
+    interval: 600
     proxy: PROXY
 
   ad:
@@ -101,7 +101,6 @@ rule-providers:
 
 rules:
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
-  - RULE-SET,ad,REJECT
   - RULE-SET,ai,PROXY
   - RULE-SET,ai-flow,PROXY
   - RULE-SET,develop,PROXY
@@ -111,6 +110,7 @@ rules:
   - IP-CIDR,172.16.0.0/12,DIRECT
   - IP-CIDR,192.168.0.0/16,DIRECT
   - IP-CIDR,10.0.0.0/8,DIRECT
+  - RULE-SET,ad,REJECT
 
   - GEOIP,CN,DIRECT
   #- MATCH,DIRECT
