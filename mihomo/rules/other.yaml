@@ -35,3 +35,5 @@ payload:
   - DOMAIN-SUFFIX,whatsapp-plus.info
   - DOMAIN-SUFFIX,whatsapp-plus.me
   - DOMAIN-SUFFIX,whatsapp-plus.net
+  #TIKTOK
+  - DOMAIN-SUFFIX,business-api.tiktok.com
