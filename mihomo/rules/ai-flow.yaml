@@ -1,4 +1,4 @@
-rules:
+payload:
   # Major cloud platforms
   # Amazon AWS / SageMaker / Ground Truth / Kinesis / Redshift
   - DOMAIN-SUFFIX,aws.amazon.com

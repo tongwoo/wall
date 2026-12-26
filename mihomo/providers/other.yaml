@@ -1,0 +1,41 @@
+payload:
+  - DOMAIN-SUFFIX,steampowered.com
+  - DOMAIN-SUFFIX,steamstatic.com
+  - DOMAIN-SUFFIX,steamcommunity.com
+  - DOMAIN-SUFFIX,spotify.com
+  - DOMAIN-SUFFIX,wikipedia.org
+  - DOMAIN-SUFFIX,microgrid.id
+  - DOMAIN-SUFFIX,gravatar.com
+  - DOMAIN-SUFFIX,1lou.pro
+  - DOMAIN-SUFFIX,pomo.mom
+  - DOMAIN-SUFFIX,protomaps.com
+  - DOMAIN-SUFFIX,godaddy.com
+  - DOMAIN-SUFFIX,wsimg.com
+  - DOMAIN-SUFFIX,openhands.dev
+  - DOMAIN-SUFFIX,hubspot.com
+  # FACEBOOK
+  #  - DOMAIN-SUFFIX,facebook.com
+  #  - DOMAIN-SUFFIX,facebook.net
+  #  - DOMAIN-SUFFIX,fb.com
+  #  - DOMAIN-SUFFIX,fb.me
+  #  - DOMAIN-SUFFIX,fbcdn.com
+  #  - DOMAIN-SUFFIX,fbcdn.net
+  #  - DOMAIN-SUFFIX,fbsbx.com
+  #  - DOMAIN-SUFFIX,m.me
+  #  - DOMAIN-SUFFIX,messenger.com
+  # WHATSAPP
+  - DOMAIN-SUFFIX,wa.me
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,whatsapp.cc
+  - DOMAIN-SUFFIX,whatsapp.info
+  - DOMAIN-SUFFIX,whatsapp.org
+  - DOMAIN-SUFFIX,whatsapp.tv
+  - DOMAIN-SUFFIX,whatsappbrand.com
+  - DOMAIN-SUFFIX,whatsapp-plus.info
+  - DOMAIN-SUFFIX,whatsapp-plus.me
+  - DOMAIN-SUFFIX,whatsapp-plus.net
+  # TIKTOK
+  #  - DOMAIN-SUFFIX,tiktok.com
+  #  - DOMAIN-SUFFIX,tiktokcdn.com
+

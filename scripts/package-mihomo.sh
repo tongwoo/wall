@@ -5,6 +5,9 @@ unset CDPATH
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
 cd "$root"
 
+# 先同步本地 rule-providers 预置文件，避免冷启动拉取失败。
+bash "$root/scripts/sync-providers.sh"
+
 # 安装包包含本地配置，默认仅允许当前用户读取。
 umask 077
 mkdir -p dist
@@ -15,8 +18,8 @@ bundle="$work/$name"
 mkdir -p "$bundle/scripts" "$bundle/mihomo"
 
 # 保持安装脚本与配置目录的相对位置，只打包安装依赖。
-cp scripts/install-mihomo.sh scripts/mihomo.service.tpl "$bundle/scripts/"
-cp -R mihomo/{config.yaml,Country.mmdb,geoip.dat,geosite.dat,proxy.sh,rules,ui} "$bundle/mihomo/"
+cp scripts/install-mihomo.sh scripts/mihomo.service.tpl scripts/sync-providers.sh "$bundle/scripts/"
+cp -R mihomo/{config.yaml,country.mmdb,geoip.dat,geosite.dat,providers,proxy.sh,rules,ui} "$bundle/mihomo/"
 cat > "$bundle/install.sh" <<'EOF'
 #!/usr/bin/env bash
 exec bash "$(dirname -- "$0")/scripts/install-mihomo.sh" "$@"

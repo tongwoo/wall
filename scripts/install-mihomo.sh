@@ -80,11 +80,21 @@ if [[ $platform == windows ]]; then
 fi
 # 保留已有配置和用户上传的内核，只补齐缺失的资源。
 cd "$source_dir"
-for item in Country.mmdb geoip.dat geosite.dat proxy.sh rules ui; do
+for item in country.mmdb geoip.dat geosite.dat proxy.sh rules ui; do
     if [[ ! -e $target/$item && ! -L $target/$item ]]; then
         cp -R -- "$item" "$target/"
     fi
 done
+if [[ -d providers ]]; then
+    mkdir -p -- "$target/providers"
+    for f in providers/*; do
+        [[ -e $f ]] || continue
+        base=$(basename -- "$f")
+        if [[ ! -e $target/providers/$base && ! -L $target/providers/$base ]]; then
+            cp -- "$f" "$target/providers/$base"
+        fi
+    done
+fi
 if [[ -e $target/config.yaml || -L $target/config.yaml ]]; then
     printf '保留已有 config.yaml，请确认 external-ui 指向 "%s/ui"。\n' "$config_dir"
 else
