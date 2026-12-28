@@ -13,6 +13,24 @@ payload:
   - DOMAIN-SUFFIX,wsimg.com
   - DOMAIN-SUFFIX,openhands.dev
   - DOMAIN-SUFFIX,hubspot.com
+  # PAYPAL
+  - DOMAIN-SUFFIX,paypal.com
+  - DOMAIN-SUFFIX,paypalobjects.com
+  - DOMAIN-SUFFIX,paypal.me
+  - DOMAIN-SUFFIX,paypalme.com
+  - DOMAIN-SUFFIX,paypal.hk
+  - DOMAIN-SUFFIX,paypal.com.hk
+  - DOMAIN-SUFFIX,paypal.com.sg
+  - DOMAIN-SUFFIX,paypal.jp
+  - DOMAIN-SUFFIX,paypal.ca
+  - DOMAIN-SUFFIX,paypal.us
+  - DOMAIN-SUFFIX,paypalcredit.com
+  - DOMAIN-SUFFIX,paypalcommunity.com
+  - DOMAIN-SUFFIX,paypal-status.com
+  - DOMAIN-SUFFIX,pypl.com
+  - DOMAIN-SUFFIX,pypl.net
+  - DOMAIN-SUFFIX,braintreegateway.com
+  - DOMAIN-SUFFIX,braintreepayments.com
   # FACEBOOK
   #  - DOMAIN-SUFFIX,facebook.com
   #  - DOMAIN-SUFFIX,facebook.net
