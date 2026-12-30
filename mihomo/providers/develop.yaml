@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,googlesource.com
   - DOMAIN-SUFFIX,gvt1.com
   - DOMAIN-SUFFIX,c.gle
+  - DOMAIN-SUFFIX,account.youtube.com
 
   # Amazon / AWS
   - DOMAIN-SUFFIX,amazon.com
